@@ -1,12 +1,10 @@
 {
-    "api_mirrors": [
-        "api.livemask-vpn.com",
-        "api.vpn-mirrors.xyz",
-        "api.vpn-mirrors.cfd"
-    ],
-    "job_mirrors": [
-        "job.livemask-vpn.com",
-        "job.vpn-mirrors.xyz",
-        "job.vpn-mirrors.cfd"
+    "version": 1,
+    "updated_at": "2026-06-08T00:00:00Z",
+    "api_endpoints": [
+      "https://api.livemask-vpn.com",
+      "https://api.vpn-mirrors.xyz",
+      "https://api.vpn-mirrors.cfd"
     ]
-}
+  }
+  
