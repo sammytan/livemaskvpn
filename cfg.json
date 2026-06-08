@@ -1,0 +1,12 @@
+{
+    "api_mirrors": [
+        "api.livemask-vpn.com",
+        "api.vpn-mirrors.xyz",
+        "api.vpn-mirrors.cfd"
+    ],
+    "job_mirrors": [
+        "job.livemask-vpn.com",
+        "job.vpn-mirrors.xyz",
+        "job.vpn-mirrors.cfd"
+    ]
+}
