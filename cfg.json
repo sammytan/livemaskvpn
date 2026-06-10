@@ -5,6 +5,11 @@
       "https://api.livemask-vpn.com",
       "https://api.vpn-mirrors.xyz",
       "https://api.vpn-mirrors.cfd"
+    ],
+    "job_endpoints": [
+      "https://job.livemask-vpn.com",
+      "https://job.vpn-mirrors.xyz",
+      "https://job.vpn-mirrors.cfd"
     ]
   }
   
